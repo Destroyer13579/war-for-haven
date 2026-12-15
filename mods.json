@@ -1,0 +1,51 @@
+{
+  "schemaVersion": "1.0.0",
+  "sourceName": "WarForHaven",
+  "lastUpdated": "2026-12-15T08:49:53Z",
+  "mods": {
+    "war-for-haven": {
+      "displayName": "War For Haven",
+      "description": "Choose the Freedom League, KG Death Bots or Metal Heads and fight for 21 command posts across Haven City. Play solo, team up in co-op or face a friend in versus. Choose from 13 regular units and five heroes.",
+      "authors": [
+        "Destroyer13579"
+      ],
+      "tags": [
+        "gameplay-mod",
+        "co-op"
+      ],
+      "supportedGames": [
+        "jak3"
+      ],
+      "websiteUrl": "https://github.com/Destroyer13579/war-for-haven",
+      "coverArtUrl": "https://raw.githubusercontent.com/Destroyer13579/war-for-haven/main/launcher-art/war-for-haven-cover-2.png",
+      "thumbnailArtUrl": "https://raw.githubusercontent.com/Destroyer13579/war-for-haven/main/launcher-art/war-for-haven-thumbnail-2.png",
+      "perGameConfig": {
+        "jak3": {
+          "releaseDate": "2026-12-15T08:49:53Z",
+          "coverArtUrl": "https://raw.githubusercontent.com/Destroyer13579/war-for-haven/main/launcher-art/war-for-haven-cover-2.png",
+          "thumbnailArtUrl": "https://raw.githubusercontent.com/Destroyer13579/war-for-haven/main/launcher-art/war-for-haven-thumbnail-2.png"
+        }
+      },
+      "externalLink": null,
+      "versions": [
+        {
+          "version": "1.4.0",
+          "publishedDate": "2026-12-15T08:49:53Z",
+          "supportedGames": [
+            "jak3"
+          ],
+          "settings": {
+            "decompConfigOverride": "",
+            "shareVanillaSaves": false
+          },
+          "assets": {
+            "windows": "https://github.com/Destroyer13579/war-for-haven/releases/download/v1.4.0/windows-v1.4.0.zip",
+            "linux": null,
+            "macos": null
+          }
+        }
+      ]
+    }
+  },
+  "texturePacks": {}
+}

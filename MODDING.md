@@ -1,0 +1,34 @@
+# Helpful for modders
+
+Open `data/goal_src/jak3/` in the extracted v1.4.0 download. Search for the symbols below in the `.gc` files. Line numbers differ between development and packaged copies.
+
+**Follow one capture first.** In `pc/conquest/conquest-world.gc`, find `conquest-world-capture`. Follow the sector owner into `conquest-draw-war-map` in `pc/conquest/conquest.gc`, then check `conquest-check-match-over` in the same file. That takes you from a player standing at a post to the map and the win condition.
+
+## War rules and interface
+
+Inside `pc/conquest/`
+
+| Change | File | Search for |
+| --- | --- | --- |
+| Army, post and unit data | `conquest-h.gc` | `conquest-faction`, `conquest-sector`, `conquest-unit` |
+| Start menu and faction choice | `conquest.gc` | `wf-draw-room`, `wf-choose-side` |
+| Map and field guide | `conquest.gc` | `conquest-draw-war-map`, `conquest-draw-guide` |
+| Army objectives and routes | `conquest-world.gc` | `conquest-world-plan`, `conquest-mesh-routes-update` |
+| Host, join and protocol | `conquest-net.gc` | `conquest-net-host`, `conquest-net-join`, `CONQUEST_NET_VERSION` |
+
+## Players and vehicles
+
+Inside `levels/city/common/`
+
+| Change | File | Search for |
+| --- | --- | --- |
+| Deployment and aiming | `conquest-city.gc` | `conquest-city-respawn-input`, `conquest-city-aim-ray` |
+| Hero points and eligibility | `conquest-hero.gc` | `conquest-hero-points-frame`, `conquest-hero-ready?` |
+| Hero targeting | `conquest-hero-ai.gc` | `wf-hero-foe?` |
+| KG and Metal Head attacks | `conquest-krew.gc` | `wf-kg-fire`, `wf-mh-shot` |
+| Vehicle assignments | `conquest-hellcat-ai.gc` | `wf-bike-assign`, `conquest-city-hellcat-pick` |
+| Shared Hellcat turret | `conquest-coop-vehicles.gc` | `conquest-coop-gunseat-ask`, `conquest-coop-gunseat-pos` |
+
+Work in a copy and rebuild after edits. For multiplayer, put the same changes on both PCs. If you change the network message format, update the sender, receiver and protocol version together. Test one capture as teammates and another as opponents.
+
+[Back to War For Haven](README.md)

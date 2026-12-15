@@ -1,6 +1,6 @@
 # Helpful for modders
 
-Open `data/goal_src/jak3/` in the extracted v1.4.0 download. Search for the symbols below in the `.gc` files. Line numbers differ between development and packaged copies.
+Open `data/goal_src/jak3/` in the extracted v1.4.1 download. Search for the symbols below in the `.gc` files. Line numbers differ between development and packaged copies.
 
 **Follow one capture first.** In `pc/conquest/conquest-world.gc`, find `conquest-world-capture`. Follow the sector owner into `conquest-draw-war-map` in `pc/conquest/conquest.gc`, then check `conquest-check-match-over` in the same file. That takes you from a player standing at a post to the map and the win condition.
 
@@ -28,6 +28,8 @@ Inside `levels/city/common/`
 | KG and Metal Head attacks | `conquest-krew.gc` | `wf-kg-fire`, `wf-mh-shot` |
 | Vehicle assignments | `conquest-hellcat-ai.gc` | `wf-bike-assign`, `conquest-city-hellcat-pick` |
 | Shared Hellcat turret | `conquest-coop-vehicles.gc` | `conquest-coop-gunseat-ask`, `conquest-coop-gunseat-pos` |
+
+The `wfh-audio` steps in `game.gp` combine the files in `data/custom_assets/jak3/war-audio/` with the original Jak 3 banks. Keep those files with the matching compiler when you rebuild.
 
 Work in a copy and rebuild after edits. For multiplayer, put the same changes on both PCs. If you change the network message format, update the sender, receiver and protocol version together. Test one capture as teammates and another as opponents.
 

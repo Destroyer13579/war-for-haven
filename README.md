@@ -2,7 +2,7 @@
 
 # War For Haven
 
-**[Download v1.4.0 for Windows](https://github.com/Destroyer13579/war-for-haven/releases/download/v1.4.0/War-For-Haven-v1.4.0.zip)** · [What’s new](https://github.com/Destroyer13579/war-for-haven/releases/tag/v1.4.0) · [Helpful for modders](MODDING.md)
+**[Install with OpenGOAL](#install-and-play)** · [Standalone ZIP](https://github.com/Destroyer13579/war-for-haven/releases/download/v1.4.1/War-For-Haven-v1.4.1.zip) · [What’s new](https://github.com/Destroyer13579/war-for-haven/releases/tag/v1.4.1) · [Helpful for modders](MODDING.md)
 
 Turn Haven City into a three-way conquest battle in **Jak 3**. Fly a Hellcat with a friend on the turret, lead a Metal Head attack through the Slums, or march a Blast Bot into the Port. Fight solo, team up, or pick rival factions on two PCs.
 
@@ -39,31 +39,36 @@ The war keeps moving across the city. While you defend one district, another arm
 
 ## Install and play
 
-You need **64-bit Windows 10 or newer**, OpenGL 4.3, at least 12 GB free and your own **Jak 3 PS2 disc image**. The standalone ZIP includes the OpenGOAL runtime.
+**Sig and Krew’s audio is built in.** Both install options include 22 extra voice clips, 11 for each hero, plus Sig’s original firing and impact sounds. All you need is your own Jak 3 PS2 disc image.
 
-1. Download **[War-For-Haven-v1.4.0.zip](https://github.com/Destroyer13579/war-for-haven/releases/download/v1.4.0/War-For-Haven-v1.4.0.zip)**. Extract everything to a fresh folder outside Program Files and cloud storage. Keep your old install and saves when updating.
-2. Run `1 - Install War For Haven.bat`, select your Jak 3 ISO and wait for **DONE**.
-3. Launch with `2 - Play War For Haven.bat`. At the title screen press **Start**, choose **War For Haven**, then pick a new save slot.
-4. For **Solo**, choose your settings and select **Continue**. Pick a faction with Left or Right, confirm with X, select a friendly post with the stick and a unit with Up or Down. Press **X** to deploy.
+Use **64-bit Windows 10 or newer** with OpenGL 4.3 and at least 12 GB free. Choose **one** installation method.
 
-<details>
-<summary><strong>OpenGOAL launcher and optional Jak II audio</strong></summary>
+### 1. OpenGOAL Launcher (recommended)
 
-Install Jak 3 in the [OpenGOAL Launcher](https://opengoal.dev/). Under **Settings → Mods**, paste the following into **Mod Source URL** and select **Add**.
+1. Install **Jak 3** in the [OpenGOAL Launcher](https://opengoal.dev/).
+2. Open **Settings → Mods**. Paste the address below into **Mod Source URL** and select **Add**.
 
-```text
-https://raw.githubusercontent.com/Destroyer13579/war-for-haven/main/mods.json
-```
+   ```text
+   https://raw.githubusercontent.com/Destroyer13579/war-for-haven/main/mods.json
+   ```
 
-Open **Jak 3 → Features → Mods**, install **War For Haven** and press **Play**. The launcher downloads `windows-v1.4.0.zip` automatically. Choose **War For Haven** at the title screen and use a new save slot.
+3. Open **Jak 3 → Features → Mods**. Install or update **War For Haven** to **v1.4.1**, then press **Play**.
 
-To add Sig’s original firing sound and 22 voice clips for Sig and Krew, finish installation, close the game and run `Add Jak II Audio.bat`. This optional step requires Python 3.11 or newer and your own extracted Jak II folder containing `SBK` and `VAG`.
+### 2. Standalone Windows ZIP
 
-</details>
+1. Download [War-For-Haven-v1.4.1.zip](https://github.com/Destroyer13579/war-for-haven/releases/download/v1.4.1/War-For-Haven-v1.4.1.zip) and extract everything to a fresh folder outside Program Files and cloud storage. Keep your old installation and saves.
+2. Run `1 - Install War For Haven.bat`, choose your Jak 3 ISO and wait for **DONE**.
+3. Run `2 - Play War For Haven.bat`.
+
+### Start a war
+
+At the title screen, press **Start**, choose **War For Haven** and select a new save slot. Press **L3** for the war map and **R3** for the field guide.
+
+For **Solo**, choose your settings and select **Continue**. Choose a faction with Left or Right and press **X**. Select a friendly post with the stick and a unit with Up or Down. Press **X** to deploy.
 
 ## Play with a friend
 
-Both players need **v1.4.0**. Sign in to Steam on both PCs and add each other as friends. Steam may show **Spacewar**.
+Both players need **v1.4.1**. Sign in to Steam on both PCs and add each other as friends. Steam may show **Spacewar**.
 
 1. **Host** — Choose **Host**, confirm the Steam guide with X, set **Aim Assist** and **Friendly Fire**, then select **Continue** to open the room. Both settings default to **No**. Friendly fire affects players and computer-controlled units.
 2. **Guest** — Choose **Join** after the room opens. The game looks for a Steam friend hosting a war and uses the host’s settings.
@@ -71,15 +76,18 @@ Both players need **v1.4.0**. Sign in to Steam on both PCs and add each other as
 
 If several friends are hosting, put the host’s 17-digit Steam ID on the first line of `coop.txt` in the game’s settings folder. Clear that line to restore automatic discovery. The included `README.txt` covers direct connections and joining a war in progress.
 
-## Field controls
+## PlayStation controls
 
-| Action | Controller | Default keyboard |
-| --- | --- | --- |
-| Confirm or jump | X | Space |
-| Aim and attack | L2 and R1 | 1 and O |
-| Melee and special action | Circle and Square | E and F |
-| Board or exit | Triangle | R |
-| War map and field guide | L3 and R3 | Comma and period |
+| Button | Action |
+| --- | --- |
+| Left stick / Right stick | Move / Look |
+| X | Confirm or jump |
+| L1 / L2 | Aim, with unit-specific actions shown on the HUD |
+| R1 | Attack |
+| Circle | Melee. Ashelin can dodge while aiming and moving sideways |
+| Square | Reload or use your unit’s special action |
+| Triangle | Board or exit a vehicle |
+| L3 / R3 | War map / Field guide |
 
 Watch the lower-left panel for your unit’s controls. **Blast Bots** aim with L1, fire the laser with R1 and launch bombs with L2. You can do both while moving and knock enemies down as you pass.
 

@@ -1,6 +1,6 @@
 # Helpful for modders
 
-Open `data/goal_src/jak3/` in the extracted v1.4.5 download. Search for the symbols below in the `.gc` files. Line numbers differ between development and packaged copies.
+Open `data/goal_src/jak3/` in the extracted v1.4.6 download. Search for the symbols below in the `.gc` files. Line numbers differ between development and packaged copies.
 
 **Follow one capture first.** In `pc/conquest/conquest-world.gc`, find `conquest-world-capture`. Follow the sector owner into `conquest-draw-war-map` in `pc/conquest/conquest.gc`, then check `conquest-check-match-over` in the same file. That takes you from a player standing at a post to the map and the win condition.
 
@@ -23,6 +23,9 @@ Inside `levels/city/common/`
 
 | Change | File | Search for |
 | --- | --- | --- |
+| Krew’s route between districts | `conquest-krew.gc` | `conquest-krew-travel` |
+| Guard Bike drivers | `conquest-city.gc` | `wf-bike-driver-ready?` |
+| Jak’s starting ammo | `conquest-hero.gc` | `conquest-hero-fill-ammo` |
 | Clone pursuit and detours | `conquest-krew.gc` | `conquest-krew-clone-hunt`, `wf-clone-course?` |
 | Deployment and aiming | `conquest-city.gc` | `conquest-city-respawn-input`, `conquest-city-aim-ray` |
 | Hero points and eligibility | `conquest-hero.gc` | `conquest-hero-points-frame`, `conquest-hero-ready?` |
@@ -36,3 +39,4 @@ The `wfh-audio` steps in `game.gp` combine the files in `data/custom_assets/jak3
 Work in a copy and rebuild after edits. For multiplayer, put the same changes on both PCs. If you change the network message format, update the sender, receiver and protocol version together. Test one capture as teammates and another as opponents.
 
 [Back to War For Haven](README.md)
+

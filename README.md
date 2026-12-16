@@ -2,13 +2,13 @@
 
 # War For Haven
 
-**[Install with OpenGOAL](#install-and-play)** · [Standalone ZIP](https://github.com/Destroyer13579/war-for-haven/releases/download/v1.4.6/War-For-Haven-v1.4.6.zip) · [What’s new](https://github.com/Destroyer13579/war-for-haven/releases/tag/v1.4.6) · [Helpful for modders](MODDING.md)
+**[Install with OpenGOAL](#install-and-play)** · [Standalone ZIP](https://github.com/Destroyer13579/war-for-haven/releases/download/v1.4.7/War-For-Haven-v1.4.7.zip) · [What’s new](https://github.com/Destroyer13579/war-for-haven/releases/tag/v1.4.7) · [Helpful for modders](MODDING.md)
 
 Turn Haven City into a three-way conquest battle in **Jak 3**. Fly a Hellcat with a friend on the turret, lead a Metal Head attack through the Slums, or march a Blast Bot into the Port. Fight solo, team up, or pick rival factions on two PCs.
 
 The war keeps moving across the city. While you defend one district, another army can take a post behind you. Check **L3** for the war map and **R3** for the field guide and each army’s plan.
 
-**New in v1.4.6** — Jak starts with half his ammo, Flamers hit harder and Roboguards move more smoothly into combat. KG and Metal Head units keep their aim when hit.
+**New in v1.4.7** — Blast Bots take the street around the Slums Market corner and check for walls before locking onto a target. Spydroids resume their orders when a target disappears.
 
 **Balance update** — The Freedom League starts with 5,000 reserves against 6,000 each for KG and Metal Heads. The League still needs balancing, and I’ll keep tuning it in future updates.
 
@@ -54,11 +54,11 @@ Use **64-bit Windows 10 or newer** with OpenGL 4.3 and at least 12 GB free. Choo
    https://raw.githubusercontent.com/Destroyer13579/war-for-haven/main/mods.json
    ```
 
-3. Open **Jak 3 → Features → Mods**. Install or update **War For Haven** to **v1.4.6**, then press **Play**.
+3. Open **Jak 3 → Features → Mods**. Install or update **War For Haven** to **v1.4.7**, then press **Play**.
 
 ### 2. Standalone Windows ZIP
 
-1. Download [War-For-Haven-v1.4.6.zip](https://github.com/Destroyer13579/war-for-haven/releases/download/v1.4.6/War-For-Haven-v1.4.6.zip) and extract everything to a fresh folder outside Program Files and cloud storage. Keep your old installation and saves.
+1. Download [War-For-Haven-v1.4.7.zip](https://github.com/Destroyer13579/war-for-haven/releases/download/v1.4.7/War-For-Haven-v1.4.7.zip) and extract everything to a fresh folder outside Program Files and cloud storage. Keep your old installation and saves.
 2. Run `1 - Install War For Haven.bat`, choose your Jak 3 ISO and wait for **DONE**.
 3. Run `2 - Play War For Haven.bat`.
 
@@ -70,7 +70,7 @@ For **Solo**, choose your settings and select **Continue**. Choose a faction wit
 
 ## Play with a friend
 
-Both players need **v1.4.6**. Sign in to Steam on both PCs and add each other as friends. Steam may show **Spacewar**.
+Both players need **v1.4.7**. Sign in to Steam on both PCs and add each other as friends. Steam may show **Spacewar**.
 
 1. **Host** — Choose **Host**, confirm the Steam guide with X, set **Aim Assist** and **Friendly Fire**, then select **Continue** to open the room. Both settings default to **No**. Friendly fire affects players and computer-controlled units.
 2. **Guest** — Choose **Join** after the room opens. The game looks for a Steam friend hosting a war and uses the host’s settings.

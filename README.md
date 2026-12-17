@@ -2,13 +2,13 @@
 
 # War For Haven
 
-**[Install with OpenGOAL](#install-and-play)** · [Standalone ZIP](https://github.com/Destroyer13579/war-for-haven/releases/download/v1.4.10/War-For-Haven-v1.4.10.zip) · [What’s new](https://github.com/Destroyer13579/war-for-haven/releases/tag/v1.4.10) · [Helpful for modders](MODDING.md)
+**[Install with OpenGOAL](#install-and-play)** · [Standalone ZIP](https://github.com/Destroyer13579/war-for-haven/releases/download/v1.4.11/War-For-Haven-v1.4.11.zip) · [What’s new](https://github.com/Destroyer13579/war-for-haven/releases/tag/v1.4.11) · [Helpful for modders](MODDING.md)
 
 Turn Haven City into a three-way conquest battle in **Jak 3**. Fly a Hellcat with a friend on the turret, lead a Metal Head attack through the Slums, or march a Blast Bot into the Port. Fight solo, team up, or pick rival factions on two PCs.
 
 The war keeps moving across the city. While you defend one district, another army can take a post behind you. Check **L3** for the war map and **R3** for the field guide and each army’s plan.
 
-**New in v1.4.10** — The Freedom League now plans attacks on North Docks and South Docks separately. A big push toward one dock no longer makes the other look fully covered.
+**New in v1.4.11** — Steam friend searches now run in the background. Press **Circle** to cancel and retry a slow join. This update also changes Jak’s health drops and Dark Jak meter, fixes a Zoomer control lock, and improves movement at West Docks.
 
 **Balance update** — The Freedom League starts with 5,000 reserves against 6,000 each for KG and Metal Heads. The League still needs balancing, and I’ll keep tuning it in future updates.
 
@@ -31,7 +31,7 @@ The war keeps moving across the city. While you defend one district, another arm
 
 ![Faction selection at Port HQ with all three armies and the starting controls](screenshots/factions.png)
 
-- **Jak** can spend his Dark transformation on a single Dark Bomb. Jump and press Square.
+- **Jak** needs 50 kills to transform with L2. Health drops are rare. Jump and press Square as Dark Jak to spend the transformation on one Dark Bomb.
 - **Ashelin** can dodge while aiming. Move left or right and press Circle.
 - **Sig** charges the Peacemaker by emptying three six-shot loads. Press R2 when you want to use it.
 - **Cyber Errol** fires plasma with R1, throws a bomb with R2 and slams the ground with Circle. His bombs recharge in eight seconds.
@@ -59,11 +59,11 @@ You’ll need **64-bit Windows 10 or newer**, **OpenGL 4.3** and **your own Jak 
    https://raw.githubusercontent.com/Destroyer13579/war-for-haven/main/mods.json
    ```
 
-3. Open **Jak 3 → Features → Mods**. Install or update **War For Haven** to **v1.4.10**, then press **Play**.
+3. Open **Jak 3 → Features → Mods**. Install or update **War For Haven** to **v1.4.11**, then press **Play**.
 
 ### 2. Standalone Windows ZIP
 
-1. Download [War-For-Haven-v1.4.10.zip](https://github.com/Destroyer13579/war-for-haven/releases/download/v1.4.10/War-For-Haven-v1.4.10.zip) and extract everything to a fresh folder outside Program Files and cloud storage. Keep your old installation and saves.
+1. Download [War-For-Haven-v1.4.11.zip](https://github.com/Destroyer13579/war-for-haven/releases/download/v1.4.11/War-For-Haven-v1.4.11.zip) and extract everything to a fresh folder outside Program Files and cloud storage. Keep your old installation and saves.
 2. Run `1 - Install War For Haven.bat`, choose your Jak 3 ISO and wait for **DONE**.
 3. Run `2 - Play War For Haven.bat`.
 
@@ -75,10 +75,10 @@ For **Solo**, choose your settings and select **Continue**. Choose a faction wit
 
 ## Play with a friend
 
-Both players need **v1.4.10**. Sign in to Steam on both PCs and add each other as friends. Steam may show **Spacewar**.
+Both players need **v1.4.11**. Sign in to Steam on both PCs and add each other as friends. Steam may show **Spacewar**.
 
 1. **Host** — Choose **Host**, confirm the Steam guide with X, set **Aim Assist** and **Friendly Fire**, then select **Continue** to open the room. Both settings default to **No**. Hellcat and Guard Bike pilots have auto-aim regardless of that setting. Friendly fire affects players and computer-controlled units.
-2. **Guest** — Choose **Join** after the room opens. The game looks for a Steam friend hosting a war and uses the host’s settings.
+2. **Guest** — Choose **Join** after the room opens. The game searches your Steam friends and uses the host’s settings. Wait for the room to sync before choosing a faction. Press **Circle** to cancel a slow search and try again.
 3. **Both players** — Pick the same faction for **co-op** or different factions for **versus**. Choose a post and unit independently. **Both players press X to ready up** before a new war starts.
 
 If several friends are hosting, put the host’s 17-digit Steam ID on the first line of `coop.txt` in the game’s settings folder. Clear that line to restore automatic discovery. The included `README.txt` covers direct connections and joining a war in progress.

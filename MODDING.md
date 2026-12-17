@@ -1,6 +1,6 @@
 # Helpful for modders
 
-Open `data/goal_src/jak3/` in the extracted v1.4.10 download. Search for the symbols below in the `.gc` files. Line numbers differ between development and packaged copies.
+Open `data/goal_src/jak3/` in the extracted v1.4.11 download. Search for the symbols below in the `.gc` files. Line numbers differ between development and packaged copies.
 
 **Follow one capture first.** In `pc/conquest/conquest-world.gc`, find `conquest-world-capture`. Follow the sector owner into `conquest-draw-war-map` in `pc/conquest/conquest.gc`, then check `conquest-check-match-over` in the same file. That takes you from a player standing at a post to the map and the win condition.
 
@@ -18,6 +18,8 @@ Inside `pc/conquest/`
 | Reinforcements and catch-up | `conquest-h.gc`, `conquest.gc` | `start-manpower-fl`, `wf-reserve-strength` |
 | Host, join and protocol | `conquest-net.gc` | `conquest-net-host`, `conquest-net-join`, `CONQUEST_NET_VERSION` |
 
+Jak’s Dark meter uses `*conquest-hero-dark-kills*` in `conquest-h.gc`. The drop chances are in `wf-keep-jak-drop?` in `engine/common-obs/collectables.gc`.
+
 ## Players and vehicles
 
 Inside `levels/city/common/`
@@ -25,6 +27,7 @@ Inside `levels/city/common/`
 | Change | File | Search for |
 | --- | --- | --- |
 | Krew’s route between districts | `conquest-krew.gc` | `conquest-krew-travel` |
+| Boarding and hit recovery | `conquest-city.gc` | `wf-pilot-transition?`, `wf-recovery-input` |
 | Guard Bike drivers | `conquest-city.gc` | `wf-bike-driver-ready?` |
 | Jak’s starting ammo | `conquest-hero.gc` | `conquest-hero-fill-ammo` |
 | Clone pursuit and detours | `conquest-krew.gc` | `conquest-krew-clone-hunt`, `wf-clone-course?` |

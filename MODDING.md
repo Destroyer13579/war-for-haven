@@ -1,6 +1,6 @@
 # Helpful for modders
 
-Open `data/goal_src/jak3/` in the extracted v1.4.11 download. Search for the symbols below in the `.gc` files. Line numbers differ between development and packaged copies.
+Open `data/goal_src/jak3/` in the extracted v1.4.12 download. Search for the symbols below in the `.gc` files. Line numbers differ between development and packaged copies.
 
 **Follow one capture first.** In `pc/conquest/conquest-world.gc`, find `conquest-world-capture`. Follow the sector owner into `conquest-draw-war-map` in `pc/conquest/conquest.gc`, then check `conquest-check-match-over` in the same file. That takes you from a player standing at a post to the map and the win condition.
 
@@ -14,6 +14,7 @@ Inside `pc/conquest/`
 | Start menu and faction choice | `conquest.gc` | `wf-draw-room`, `wf-choose-side` |
 | Map and field guide | `conquest.gc` | `conquest-draw-war-map`, `conquest-draw-guide` |
 | Army objectives and routes | `conquest-world.gc` | `conquest-world-plan`, `conquest-mesh-routes-update` |
+| HQ defense and reassignment | `conquest-world.gc` | `conquest-world-want`, `wf-hq-demand`, `conquest-world-committed?` |
 | Freedom League dock priorities | `conquest-world.gc` | `wf-front-area-load`, `conquest-world-pick` |
 | Reinforcements and catch-up | `conquest-h.gc`, `conquest.gc` | `start-manpower-fl`, `wf-reserve-strength` |
 | Host, join and protocol | `conquest-net.gc` | `conquest-net-host`, `conquest-net-join`, `CONQUEST_NET_VERSION` |

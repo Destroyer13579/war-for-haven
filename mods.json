@@ -1,7 +1,7 @@
 {
   "schemaVersion": "1.0.0",
   "sourceName": "WarForHaven",
-  "lastUpdated": "2026-12-17T05:09:11Z",
+  "lastUpdated": "2026-12-18T04:22:51Z",
   "mods": {
     "war-for-haven": {
       "displayName": "War For Haven",
@@ -28,6 +28,22 @@
       },
       "externalLink": null,
       "versions": [
+        {
+          "version": "1.4.13",
+          "publishedDate": "2026-12-18T04:22:51Z",
+          "supportedGames": [
+            "jak3"
+          ],
+          "settings": {
+            "decompConfigOverride": "",
+            "shareVanillaSaves": false
+          },
+          "assets": {
+            "windows": "https://github.com/Destroyer13579/war-for-haven/releases/download/v1.4.13/windows-v1.4.13.zip",
+            "linux": null,
+            "macos": null
+          }
+        },
         {
           "version": "1.4.12",
           "publishedDate": "2026-12-17T05:09:11Z",

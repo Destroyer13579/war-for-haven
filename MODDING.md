@@ -1,6 +1,6 @@
 # Helpful for modders
 
-Open `data/goal_src/jak3/` in the extracted v1.4.12 download. Search for the symbols below in the `.gc` files. Line numbers differ between development and packaged copies.
+Open `data/goal_src/jak3/` in the extracted v1.4.13 download. Search for the symbols below in the `.gc` files. Line numbers differ between development and packaged copies.
 
 **Follow one capture first.** In `pc/conquest/conquest-world.gc`, find `conquest-world-capture`. Follow the sector owner into `conquest-draw-war-map` in `pc/conquest/conquest.gc`, then check `conquest-check-match-over` in the same file. That takes you from a player standing at a post to the map and the win condition.
 
@@ -39,7 +39,10 @@ Inside `levels/city/common/`
 | Hero targeting | `conquest-hero-ai.gc` | `wf-hero-foe?` |
 | KG and Metal Head attacks | `conquest-krew.gc` | `wf-kg-fire`, `wf-mh-shot` |
 | Vehicle assignments | `conquest-hellcat-ai.gc` | `wf-bike-assign`, `conquest-city-hellcat-pick` |
-| Shared Hellcat turret | `conquest-coop-vehicles.gc` | `conquest-coop-gunseat-ask`, `conquest-coop-gunseat-pos` |
+| Guest Jak’s model | `conquest-coop-world.gc` | `conquest-coop-world-take-jak`, `conquest-coop-world-jak-frame` |
+| Guest hit detection | `conquest-net.gc`, `conquest-city.gc` | `wf-net-player-gun?`, `conquest-city-net-shooter` |
+| Remote vehicle movement | `conquest-coop-vehicles.gc` | `conquest-coop-vpose`, `wf-coop-ride-glide` |
+| Guard Bike passenger and Hellcat gunner | `conquest-coop-vehicles.gc` | `conquest-coop-gunseat-ask`, `conquest-coop-gunseat-pos` |
 
 ## AI movement
 

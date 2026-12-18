@@ -2,13 +2,13 @@
 
 # War For Haven
 
-**[Install with OpenGOAL](#install-and-play)** · [Standalone ZIP](https://github.com/Destroyer13579/war-for-haven/releases/download/v1.4.12/War-For-Haven-v1.4.12.zip) · [What’s new](https://github.com/Destroyer13579/war-for-haven/releases/tag/v1.4.12) · [Helpful for modders](MODDING.md)
+**[Install with OpenGOAL](#install-and-play)** · [Standalone ZIP](https://github.com/Destroyer13579/war-for-haven/releases/download/v1.4.13/War-For-Haven-v1.4.13.zip) · [What’s new](https://github.com/Destroyer13579/war-for-haven/releases/tag/v1.4.13) · [Helpful for modders](MODDING.md)
 
 Turn Haven City into a three-way conquest battle in **Jak 3**. Fly a Hellcat with a friend on the turret, lead a Metal Head attack through the Slums, or march a Blast Bot into the Port. Fight solo, team up, or pick rival factions on two PCs.
 
 The war keeps moving across the city. While you defend one district, another army can take a post behind you. Check **L3** for the war map and **R3** for the field guide and each army’s plan.
 
-**New in v1.4.12** — Steam guests keep trying to connect if the first request fails. HQs send fewer troops back for small threats and let idle defenders return to the front sooner.
+**New in v1.4.13** — Ride together on a Guard Bike, see smoother vehicle movement and get more reliable hit detection when a guest plays Jak. Both players should update before joining.
 
 **Balance update** — The Freedom League starts with 5,000 reserves against 6,000 each for KG and Metal Heads. The League still needs balancing, and I’ll keep tuning it in future updates.
 
@@ -59,11 +59,11 @@ You’ll need **64-bit Windows 10 or newer**, **OpenGL 4.3** and **your own Jak 
    https://raw.githubusercontent.com/Destroyer13579/war-for-haven/main/mods.json
    ```
 
-3. Open **Jak 3 → Features → Mods**. Install or update **War For Haven** to **v1.4.12**, then press **Play**.
+3. Open **Jak 3 → Features → Mods**. Install or update **War For Haven** to **v1.4.13**, then press **Play**.
 
 ### 2. Standalone Windows ZIP
 
-1. Download [War-For-Haven-v1.4.12.zip](https://github.com/Destroyer13579/war-for-haven/releases/download/v1.4.12/War-For-Haven-v1.4.12.zip) and extract everything to a fresh folder outside Program Files and cloud storage. Keep your old installation and saves.
+1. Download [War-For-Haven-v1.4.13.zip](https://github.com/Destroyer13579/war-for-haven/releases/download/v1.4.13/War-For-Haven-v1.4.13.zip) and extract everything to a fresh folder outside Program Files and cloud storage. Keep your old installation and saves.
 2. Run `1 - Install War For Haven.bat`, choose your Jak 3 ISO and wait for **DONE**.
 3. Run `2 - Play War For Haven.bat`.
 
@@ -75,7 +75,7 @@ For **Solo**, choose your settings and select **Continue**. Choose a faction wit
 
 ## Play with a friend
 
-Both players need **v1.4.12**. Sign in to Steam on both PCs and add each other as friends. Steam may show **Spacewar**.
+Both players need **v1.4.13**. Sign in to Steam on both PCs and add each other as friends. Steam may show **Spacewar**.
 
 1. **Host** — Choose **Host**, confirm the Steam guide with X, set **Aim Assist** and **Friendly Fire**, then select **Continue** to open the room. Both settings default to **No**. Hellcat and Guard Bike pilots have auto-aim regardless of that setting. Friendly fire affects players and computer-controlled units.
 2. **Guest** — Choose **Join** after the room opens. The game searches your Steam friends and uses the host’s settings. Wait for the room to sync before choosing a faction. Press **Circle** to cancel a slow search and try again.
@@ -100,7 +100,9 @@ Watch the lower-left panel for your unit’s controls. **Blast Bots** aim with L
 
 Press **R3** to open the [field guide](screenshots/controls.png). Use **D-pad Left or Right** to change pages. Read it during deployment if you have time. The war keeps running while you read in the field.
 
-**League drivers** can land and stop near guards to pick up a passenger on a Guard Bike or a passenger and gunner in a Hellcat. A teammate can press Triangle beside your landed Hellcat to take the turret. Landing again drops off the passenger. Exiting unloads the crew.
+**League drivers** can land and stop near guards to pick up a passenger on a Guard Bike or a passenger and gunner in a Hellcat. Land again to let the AI passenger out. Exit to unload the whole crew.
+
+**Riding with a friend** — Pick the Freedom League together. Have the driver land and hold still. Stand beside the vehicle and press **Triangle** to ride on the Guard Bike or take the Hellcat turret. Press **Triangle** again to get off. A player stays on the bike when it lands.
 
 [Join the War For Haven Discord](https://discord.gg/HQkAf8CDBv) · [Report a problem](https://github.com/Destroyer13579/war-for-haven/issues) · [Helpful for modders](MODDING.md) · [All releases](https://github.com/Destroyer13579/war-for-haven/releases)
 
